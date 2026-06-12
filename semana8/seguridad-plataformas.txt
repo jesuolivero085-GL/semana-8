@@ -1,0 +1,5 @@
+- No exponer datos personales.
+- Proteger credenciales con contraseñas seguras.
+- Usar conexiones seguras como HTTPS.
+- Registrar accesos y actividades.
+- Limitar el acceso a información sensible.
